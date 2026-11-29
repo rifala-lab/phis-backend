@@ -1,0 +1,14 @@
+[
+  {
+    "type": "create",
+    "title": "Buat Akun MEMBER",
+    "description": "User: test_member_by_perm | Durasi: 60 Hari",
+    "timestamp": 1787646826858
+  },
+  {
+    "type": "edit",
+    "title": "Perpanjang Masa Aktif",
+    "description": "User: test_member_by_perm | Tambah: 30 Hari | Exp: 2026-11-23",
+    "timestamp": 1787646826858
+  }
+]

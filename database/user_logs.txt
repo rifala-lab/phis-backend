@@ -1,0 +1,17 @@
+[SYSTEM] Database user_logs initialized.
+[2026-08-24T14:58:58.019Z] GET /ping - IP: ::1
+[2026-08-24T14:58:58.031Z] POST /validate - IP: ::1
+[2026-08-25T07:15:59.943Z] GET /ping - IP: ::1
+[2026-08-25T07:15:59.958Z] POST /validate - IP: ::1
+[2026-08-25T07:16:07.969Z] POST /validate - IP: ::1
+[2026-08-25T07:16:11.460Z] POST /validate - IP: ::1
+[2026-08-25T07:29:30.288Z] GET /ping - IP: ::1
+[2026-08-25T07:29:30.299Z] GET /userAdd?key=KEY-9827AC7A&username=member_test_01&password=pass123&day=30&role=member - IP: ::1
+Darkness Created member_test_01 Role member Days 30
+[2026-08-25 14:54:20.984 WIB] GET /ping - IP: ::1
+[2026-08-25 14:54:21.062 WIB] POST /validate - IP: ::1
+[2026-08-25 14:54:21.066 WIB] POST /validate - IP: ::1
+test_owner Created test_vip_created Role vip Days 365
+test_reseller_1m Created test_member_by_1m Role member Days 30
+test_reseller_perm Created test_member_by_perm Role member Days 60
+test_reseller_perm Edited test_member_by_perm Add Days 30

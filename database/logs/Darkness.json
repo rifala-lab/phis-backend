@@ -1,0 +1,62 @@
+[
+  {
+    "type": "login",
+    "title": "Login Berhasil",
+    "description": "IP: ::1 | Device: test-device-123",
+    "timestamp": 1787583538032
+  },
+  {
+    "type": "login",
+    "title": "Login Berhasil",
+    "description": "IP: ::1 | Device: test-device-123",
+    "timestamp": 1787642171462
+  },
+  {
+    "type": "create",
+    "title": "Buat Akun MEMBER",
+    "description": "User: member_test_01 | Durasi: 30 Hari",
+    "timestamp": 1787642970300
+  },
+  {
+    "type": "login",
+    "title": "Login Berhasil",
+    "description": "IP: ::1 | Device: test-device-123",
+    "timestamp": 1787644461064
+  },
+  {
+    "type": "login",
+    "title": "Login Berhasil",
+    "description": "IP: undefined | Device: TEST_DEVICE",
+    "timestamp": 1787649953676
+  },
+  {
+    "type": "login",
+    "title": "Login Berhasil",
+    "description": "IP: undefined | Device: TEST_DEVICE",
+    "timestamp": 1787649953692
+  },
+  {
+    "type": "login",
+    "title": "Login Berhasil",
+    "description": "IP: 127.0.0.1 | Device: DEVICE_A",
+    "timestamp": 1787653732367
+  },
+  {
+    "type": "login",
+    "title": "Login Berhasil",
+    "description": "IP: 127.0.0.1 | Device: DEVICE_A",
+    "timestamp": 1787653732371
+  },
+  {
+    "type": "logout",
+    "title": "Logout Berhasil",
+    "description": "Device unlinked and session closed",
+    "timestamp": 1787653732372
+  },
+  {
+    "type": "login",
+    "title": "Login Berhasil",
+    "description": "IP: 127.0.0.1 | Device: DEVICE_B",
+    "timestamp": 1787653732373
+  }
+]

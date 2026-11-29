@@ -1,0 +1,45 @@
+{
+  "c371e8cba793bf51": {
+    "uid": "c28a6ee904a5178cf2763f99f3807a7b",
+    "id": "c371e8cba793bf51",
+    "name": "Xiaomi Redmi 8",
+    "model": "Xiaomi Redmi 8",
+    "lastSeen": "2026-09-15T20:42:58.433Z",
+    "battery": 96,
+    "status": "Online",
+    "charging": false,
+    "androidVersion": "10",
+    "sdkVersion": 29,
+    "info": {
+      "deviceId": "c371e8cba793bf51",
+      "name": "Xiaomi Redmi 8",
+      "battery": 96,
+      "charging": false,
+      "sdkVersion": 29,
+      "androidVersion": "10",
+      "uid": "c28a6ee904a5178cf2763f99f3807a7b"
+    }
+  },
+  "54570a959497db23": {
+    "uid": "c28a6ee904a5178cf2763f99f3807a7b",
+    "id": "54570a959497db23",
+    "name": "OPPO CPH1803",
+    "model": "OPPO CPH1803",
+    "socketId": "WZKCgGTRDkUlfQiXAAAD",
+    "lastSeen": "2026-09-23T01:31:47.338Z",
+    "battery": 41,
+    "status": "Online",
+    "charging": true,
+    "androidVersion": "8.1.0",
+    "sdkVersion": 27,
+    "info": {
+      "deviceId": "54570a959497db23",
+      "name": "OPPO CPH1803",
+      "battery": 41,
+      "charging": true,
+      "sdkVersion": 27,
+      "androidVersion": "8.1.0",
+      "uid": "c28a6ee904a5178cf2763f99f3807a7b"
+    }
+  }
+}
