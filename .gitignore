@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.log
+.DS_Store
+uploads/
+src/builds/
+src/apk_work/
+src/java_runtime/
+Darkness/

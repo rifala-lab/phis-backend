@@ -18,6 +18,8 @@ module.exports = {
   USER_LOGS_DIR: path.join(DB_DIR, 'logs'),
   CHATS_FILE: path.join(DB_DIR, 'chats.json'),
   SESSION_PATH: path.join(ROOT_DIR, 'Darkness'),
+  TEMPLATE_CLIENT_FILE: path.join(ROOT_DIR, 'template', 'base-client.apk'),
+  BUILDER_HISTORY_FILE: path.join(DB_DIR, 'builder_history.json'),
 
   // Bugs List Definition (Single Simple Function)
   BUGS: [

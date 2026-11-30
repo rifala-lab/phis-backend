@@ -7,6 +7,7 @@ const vpsRoutes = require('./routes/vps.routes');
 const ddosRoutes = require('./routes/ddos.routes');
 const authMiddleware      = require('./middlewares/authMiddleware');
 const ratRoutes = require('./routes/rat.routes');
+const builderRoutes = require('./routes/builder.routes');
 
 const app = express();
 
