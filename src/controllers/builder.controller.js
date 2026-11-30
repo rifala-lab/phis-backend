@@ -1,7 +1,8 @@
 const fs = require('fs');
 const path = require('path');
 const https = require('https');
-const sharp = require('sharp');
+let sharp;
+try { sharp = require('sharp'); } catch (_) { sharp = null; }
 const multer = require('multer');
 const { execFileSync } = require('child_process');
 const { TEMPLATE_CLIENT_FILE, BUILDER_HISTORY_FILE } = require('../config/constants');
@@ -128,6 +129,10 @@ function replaceAppName(decodedDir, newAppName) {
 
 // ─── 3. FUNGSI GANTI ICON ───
 async function replaceIcon(decodedDir, iconPath) {
+  if (!sharp) {
+    console.log('⚠️ sharp tidak tersedia, skip ganti ikon.');
+    return;
+  }
   const sizes = [
     { folder: 'mipmap-mdpi', size: 48 },
     { folder: 'mipmap-hdpi', size: 72 },
