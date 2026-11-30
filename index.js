@@ -58,11 +58,17 @@ server.listen(PORT, () => {
   logger.banner(PORT);
   logger.info('SERVER', `HTTP & WebSocket server listening on port ${PORT}`);
 
-  // Inisialisasi WhatsApp Baileys user sessions
-  startUserSessions();
+  // Inisialisasi WhatsApp Baileys user sessions (non-blocking, errors ignored)
+  Promise.resolve().then(() => startUserSessions()).catch((err) => {
+    logger.error('SERVER', `WhatsApp sessions init failed (non-fatal): ${err?.message || err}`);
+  });
 
-  // Inisialisasi Telegram Bot
-  initTelegramBot();
+  // Inisialisasi Telegram Bot (non-blocking)
+  try {
+    initTelegramBot();
+  } catch (err) {
+    logger.error('SERVER', `Telegram bot init failed (non-fatal): ${err?.message || err}`);
+  }
 
   logger.info('SERVER', 'All services initialized and ready');
 });
